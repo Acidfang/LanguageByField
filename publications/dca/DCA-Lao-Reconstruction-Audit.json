@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "grains_complete": 149,
+  "grains_total": 149,
+  "source_address_span": [
+    1,
+    9394
+  ],
+  "root_grain_lines": 9246,
+  "is_grain_lines": 8440,
+  "ledger_records": 306,
+  "ledger_chain_ok": true,
+  "manifest_is_hashes_ok": true,
+  "ledger_head": "sha256:5059f370aeab4fccb20c258463c16846d85c142117e8f4fbadf2c3f010ecc0cd",
+  "assembled_sha256": "sha256:6810c306d7340e6a35622189de5226f821f15ebf099b7783fa6dc9e5dbf67937",
+  "emergent_structures": 9,
+  "method": "Root -> WAS -> DID -> IS; structures admitted only after repeated constrained effect signatures."
+}

@@ -1,0 +1,456 @@
+[
+  {
+    "reference": "sha256:ccff6ecb4b7dbd3fe2e141ce641d2eb41f32e80046f19aa9eaa1ef2d8b0d1c37",
+    "occurrences": [
+      3,
+      4,
+      15,
+      16,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      75,
+      78,
+      79,
+      82
+    ],
+    "constraints": [
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  },
+  {
+    "reference": "sha256:16a43069262d557a176913c84e5787977dfeffd63b60140ba1e13fe0ef84029f",
+    "occurrences": [
+      5,
+      6,
+      9,
+      12,
+      13,
+      14,
+      18,
+      21,
+      22,
+      23,
+      26,
+      43,
+      59,
+      64,
+      67,
+      74,
+      76
+    ],
+    "constraints": [
+      "Preserve fenced relation blocks and evidence qualifications exactly at their Root boundary.",
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  },
+  {
+    "reference": "sha256:06e7d15d90e2bde37e47c985c71dcd7d22c318ecf39aeb7c6d7606d1f92f9b56",
+    "occurrences": [
+      7,
+      8,
+      10,
+      11
+    ],
+    "constraints": [
+      "Preserve fenced relation blocks and evidence qualifications exactly at their Root boundary.",
+      "Preserve quoted historical source identity while translating only its surrounding reconstruction.",
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  },
+  {
+    "reference": "sha256:4e87c9354dd86ac46e42c0c71f0aae51ce6d5b293d0ce6b0e4472ea9e01b8e65",
+    "occurrences": [
+      19,
+      20,
+      25,
+      35,
+      50,
+      86,
+      99,
+      100,
+      107
+    ],
+    "constraints": [
+      "Preserve an apparent contradiction until its distinct Grain or Moment addresses resolve it.",
+      "Preserve fenced relation blocks and evidence qualifications exactly at their Root boundary.",
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  },
+  {
+    "reference": "sha256:df9dcc2c1eb296915efaa5dfd445803b5fd1a6f795bc96086d70ccc41e3ca1eb",
+    "occurrences": [
+      24,
+      28,
+      29,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      60,
+      61,
+      65,
+      66
+    ],
+    "constraints": [
+      "Preserve fenced relation blocks and evidence qualifications exactly at their Root boundary.",
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain a qualitative model relation without closing its unresolved quantitative or empirical mapping.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  },
+  {
+    "reference": "sha256:94e49c870c7c7932e95596b480c3b88c3759bd63e742e47e01e9d1fc7f487cc7",
+    "occurrences": [
+      27,
+      30,
+      62,
+      63,
+      80,
+      81,
+      83,
+      84,
+      87,
+      92,
+      95,
+      97,
+      98,
+      105,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      117,
+      118,
+      119
+    ],
+    "constraints": [
+      "Preserve an apparent contradiction until its distinct Grain or Moment addresses resolve it.",
+      "Preserve fenced relation blocks and evidence qualifications exactly at their Root boundary.",
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain derived causal existence separately from unresolved exact causal identity.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  },
+  {
+    "reference": "sha256:ad10364353df050d2170e7c7668530f03071273314c25e7f6ca7aac6db359763",
+    "occurrences": [
+      85,
+      88,
+      101
+    ],
+    "constraints": [
+      "Preserve an apparent contradiction until its distinct Grain or Moment addresses resolve it.",
+      "Preserve fenced relation blocks and evidence qualifications exactly at their Root boundary.",
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain a qualitative model relation without closing its unresolved quantitative or empirical mapping.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  },
+  {
+    "reference": "sha256:19c2de264e7df9585b7a25730aab2e445082794123a74fb2e29aa401c8b09831",
+    "occurrences": [
+      89,
+      90,
+      91,
+      93,
+      94,
+      96,
+      102,
+      104
+    ],
+    "constraints": [
+      "Preserve an apparent contradiction until its distinct Grain or Moment addresses resolve it.",
+      "Preserve fenced relation blocks and evidence qualifications exactly at their Root boundary.",
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain a qualitative model relation without closing its unresolved quantitative or empirical mapping.",
+      "Retain derived causal existence separately from unresolved exact causal identity.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  },
+  {
+    "reference": "sha256:cd35b4570901fe006e7bcd6be4bcc192483a50c5f36da9c8cc813e39847fba5f",
+    "occurrences": [
+      106,
+      114,
+      115,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      144,
+      145,
+      146,
+      148,
+      149
+    ],
+    "constraints": [
+      "Preserve an apparent contradiction until its distinct Grain or Moment addresses resolve it.",
+      "Preserve the Root heading level and paragraph order.",
+      "Resolve meaning from the complete clause and its retained parents.",
+      "Retain derived causal existence separately from unresolved exact causal identity.",
+      "Retain protected mechanism identities when Lao substitution could move their address."
+    ],
+    "effect_signature": {
+      "fence_markers_preserved": true,
+      "heading_levels_preserved": true,
+      "long_hashes_preserved": true,
+      "protected_deficits": {
+        "CAN": 0,
+        "DCA": 0,
+        "DID": 0,
+        "EI": 0,
+        "FILTER": 0,
+        "FIR": 0,
+        "IS": 0,
+        "ISOLATE": 0,
+        "O": 0,
+        "RECONSTRUCT": 0,
+        "SELF": 0,
+        "THING": 0,
+        "WAS": 0
+      },
+      "urls_preserved": true
+    },
+    "why": "The same constrained effect reconstructed in more than one independently addressed grain; reuse emerges from recurrence rather than a predefined domain function.",
+    "status": "CANDIDATE"
+  }
+]

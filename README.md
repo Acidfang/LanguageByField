@@ -220,6 +220,17 @@ python -m compileall -q src tests
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
+## Reconstruction-first public drafts
+
+The DCA sister documents are published as complete-document reconstruction
+examples rather than sentence-by-sentence substitution samples. Their retained
+method is documented in
+[Reconstruction-First Translation](docs/RECONSTRUCTION-FIRST-TRANSLATION.md).
+
+The release carriers include the Te Reo Maori and Lao public drafts, their PDF
+renders, and the verification records used to preserve source structure,
+identity, evidence addresses, and recurring effect signatures.
+
 ## License
 
 MIT
