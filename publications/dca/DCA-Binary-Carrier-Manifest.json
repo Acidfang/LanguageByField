@@ -1,0 +1,12 @@
+{
+  "schema": "DCA-BINARY-CARRIER/1",
+  "root": "DCA-WHITEPAPER.md",
+  "encoding_projection": "UTF-8",
+  "byte_count": 497605,
+  "bit_count": 3980840,
+  "sha256": "3c7b8b09116074b18f451350c6a69ed8ef054098bede046211d9b3ccbd37639f",
+  "bit_address": "byte_index*8 + bit_index_msb_first",
+  "reconstruction": "concatenate addressed bytes; strict UTF-8 decode",
+  "reconstruction_matches_source": true,
+  "boundary": "Bits preserve the carrier exactly; meaning remains joined through the retained source ledger."
+}
