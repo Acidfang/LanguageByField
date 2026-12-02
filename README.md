@@ -231,6 +231,10 @@ The release carriers include the Te Reo Maori and Lao public drafts, their PDF
 renders, and the verification records used to preserve source structure,
 identity, evidence addresses, and recurring effect signatures.
 
+The complete published DCA document set, every file byte-identical to its Zenodo
+record, is indexed in [publications/dca](publications/dca/README.md). All
+versions: https://doi.org/10.5281/zenodo.21865660
+
 ## License
 
 MIT
